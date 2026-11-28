@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "id": "omidrive",
+  "name": "OmiDrive",
+  "kind": "plugin",
+  "version": "0.51.0",
+  "licence": "MIT",
+  "min_app_version": "0.51.0",
+  "summary": "The driveline to 3D print: shafts of any profile, universal joints, couplings, bearings and adaptors, bevel differentials with the ring gear at the side or the centre, gearboxes and axles.",
+  "category": "generators",
+  "tags": [
+    "rc",
+    "drivetrain",
+    "differential",
+    "universal-joint",
+    "gearbox",
+    "3d-printing"
+  ],
+  "permissions": [],
+  "files": [
+    {
+      "asset": "omidrive-0.51.0.zip",
+      "role": "package"
+    }
+  ]
+}
