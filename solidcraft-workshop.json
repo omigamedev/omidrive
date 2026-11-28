@@ -6,7 +6,7 @@
   "version": "0.51.0",
   "licence": "MIT",
   "min_app_version": "0.51.0",
-  "summary": "The driveline to 3D print: shafts of any profile, universal joints, couplings, bearings and adaptors, bevel differentials with the ring gear at the side or the centre, gearboxes and axles.",
+  "summary": "The driveline to 3D print: shafts, universal joints, couplings, bearings, bevel differentials, gearboxes and axles.",
   "category": "generators",
   "tags": [
     "rc",
